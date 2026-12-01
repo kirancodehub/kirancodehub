@@ -87,12 +87,15 @@ I am actively developing professional web applications and management systems.
 - Exploring modern web technologies
 - Sharing knowledge through teaching and practical projects
 
+
 ## 🤝 Connect With Me
 
-- GitHub: [@kirancodehub](https://github.com/kirancodehub)
+- 💻 GitHub: [@kirancodehub](https://github.com/kirancodehub)
+- 👩‍💻 Role: PHP / Laravel Developer & IT Instructor
 
 ---
 
 ⭐ Thank you for visiting my profile!
 
 **Let's build something amazing together!**
+
