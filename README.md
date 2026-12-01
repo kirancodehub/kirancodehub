@@ -59,9 +59,6 @@ I am actively developing professional web applications and management systems.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kirancodehub&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kirancodehub&layout=compact&theme=tokyonight)
 
 ## 🎯 Current Goals
 
